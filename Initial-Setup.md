@@ -22,4 +22,5 @@ yarn --version
 
 
 # Running Live Server (live-server)
+### Start live-server
 `live-server public/`
