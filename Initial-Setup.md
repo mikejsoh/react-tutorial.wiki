@@ -30,3 +30,13 @@ yarn --version
 yarn global add babel-cli@6.24.1
 babel --version
 ```
+
+# Setup Project to use yarn
+```
+yarn init
+```
+
+### Install yarn dependencies
+```
+yarn add babel-preset-react@6.24.1
+```
