@@ -19,3 +19,7 @@ yarn --version
 
 ### Install live-server
 `yarn global add live-server`
+
+
+# Running Live Server (live-server)
+`live-server public/`
