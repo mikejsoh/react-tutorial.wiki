@@ -31,7 +31,7 @@ yarn global add babel-cli@6.24.1
 babel --version
 ```
 
-# Setup Project to use yarn
+# Setup project to use yarn
 ```
 yarn init
 ```
