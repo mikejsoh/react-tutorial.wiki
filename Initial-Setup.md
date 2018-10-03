@@ -17,26 +17,27 @@ npm install -g yarn
 yarn --version
 ```
 
+
+
+# Running the project (live-server and babel)
 ### Install live-server
 `yarn global add live-server`
 
-
-# Running Live Server (live-server)
 ### Start live-server
 `live-server public/`
 
-# Installing Babel
+### Installing Babel
 ```
 yarn global add babel-cli@6.24.1
 babel --version
 ```
 
-# Setup project to use yarn
+### Setup project to use yarn
 ```
 yarn init
 ```
 
-### Install yarn dependencies
+### Install yarn babel dependencies
 ```
 yarn add babel-preset-react@6.24.1 babel-preset-env@1.5.2
 ```
