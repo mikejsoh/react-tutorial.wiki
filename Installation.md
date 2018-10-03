@@ -1,19 +1,18 @@
 # Environment Setup MacOS
 
-Check if nodejs is installed using brew
+### Check if nodejs is installed using brew
 
 `brew list`
 
-Check if yarn is installed using npm
+### Check if yarn is installed using npm
 
 `npm list -g --depth=0`
 
-Install nodejs and yarn
+### Install nodejs and yarn
+```
+brew install node
+node --version
 
-`brew install node`
-
-`node --version`
-
-`npm install -g yarn`
-
-`yarn --version`
+npm install -g yarn
+yarn --version
+```
