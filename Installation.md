@@ -16,3 +16,6 @@ node --version
 npm install -g yarn
 yarn --version
 ```
+
+### Install live-server
+`yarn global add live-server`
