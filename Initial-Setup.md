@@ -24,3 +24,9 @@ yarn --version
 # Running Live Server (live-server)
 ### Start live-server
 `live-server public/`
+
+# Installing Babel
+```
+yarn global add babel-cli@6.24.1
+babel --version
+```
